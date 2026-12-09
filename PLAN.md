@@ -55,7 +55,7 @@ Constaté le 2026-12-08 :
 - [x] **ex00** `var.php` — 4 variables, sortie avec `gettype()`, types non codés en dur
 - [ ] **ex01** `csv.php` — lire `ex01.txt`, afficher une valeur par ligne
 - [x] **ex02** `array2hash.php` — tableau de tableaux → hash `age => name`
-- [ ] **ex03** `array2hash_sorted.php` — hash `name => age` trié alphabétique inverse
+- [x] **ex03** `array2hash_sorted.php` — hash `name => age` trié alphabétique inverse
 - [ ] **ex04** `capital_city_from.php` — état → capitale, sinon `"Unknown"`
 - [ ] **ex05** `search_by_states.php` — gérer états et capitales, messages exacts
 - [ ] **ex06** `mendeleiev.php` — lire `ex06.txt` et générer `mendeleiev.html` (table, `h4`, `ul`, cellules vides)
@@ -146,6 +146,7 @@ Constaté le 2026-12-08 :
 | 2026-12-09 | 1 | ex00 → ex05 validés, W3C 0 erreur / 0 warning | Day 1 terminé |
 | 2026-12-09 | 2 | ex00 `var.php` validé, sortie identique à l'attendu | `gettype()` utilisé |
 | 2026-12-09 | 2 | ex01 `csv.php` et ex02 `array2hash.php` validés | `str_getcsv`, hash `age => name` |
+| 2026-12-09 | 2 | ex03 `array2hash_sorted.php` validé | `krsort` + `SORT_STRING` |
 
 ---
 
