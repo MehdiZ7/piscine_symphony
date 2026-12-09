@@ -145,3 +145,15 @@ Constaté le 2026-12-08 :
 | 2026-12-08 | 0 | Inventaire des sujets/annexes, constat environnement, création du plan | Composer et extensions manquants |
 | 2026-12-09 | 1 | ex00 → ex05 validés, W3C 0 erreur / 0 warning | Day 1 terminé |
 | 2026-12-09 | 2 | ex00 `var.php` validé, sortie identique à l'attendu | `gettype()` utilisé |
+
+---
+
+## 4. Conventions Notion — page « Apprendre PHP »
+
+- Organiser la page **par thème**, jamais par exercice.
+- Ne garder que les **notions à réviser** : pas d'énoncé, pas d'exigences du sujet,
+  pas de code final d'exercice.
+- Donner aux thèmes un nom explicite et durable (ex. « Variables et types de données »).
+- Ajouter les nouveaux thèmes **à la suite** de la page.
+- Relier chaque notion au **concept**, pas à l'exercice qui l'a introduit.
+- Exemple appliqué : ex00 du day 2 → thème « Variables et types de données ».
