@@ -41,13 +41,13 @@ Constaté le 2026-12-08 :
 
 ## 2. Programme des 9 jours
 
-### Day 1 — Initiation (HTML / CSS / JS / shell) 🟡
-- [ ] **ex00** `myawesomescript.sh` — résoudre une URL bit.ly avec `curl`, `grep`, `cut` uniquement
-- [ ] **ex01** `cv.html` — CV HTML/CSS sémantique : `title`, `h1`, table (`table/th/tr/td`), `ul`, `ol`, bordures `solid` + `collapse`, cellule bas-droite `#424242`, un style via `<style>` et un via attribut `style`
-- [ ] **ex02** `form.html` — formulaire HTML5 complet + intégrer `popup.js` **sans le modifier** (bouton `onclick="displayFormContents();"`)
-- [ ] **ex03** `copy.html` — reproduire `page.png` avec `style.css` fourni **non modifiable**, HTML sémantique
-- [ ] **ex04** `snippets.html` — importer `file1.js` → `file4.js` sans les modifier, pop-up correct (ordre/encodage)
-- [ ] **ex05** `index.html` + assets — réparer jusqu'à **0 erreur / 0 warning** au validateur W3C
+### Day 1 — Initiation (HTML / CSS / JS / shell) ✅
+- [x] **ex00** `myawesomescript.sh` — résoudre une URL bit.ly avec `curl`, `grep`, `cut` uniquement
+- [x] **ex01** `cv.html` — CV HTML/CSS sémantique : `title`, `h1`, table (`table/th/tr/td`), `ul`, `ol`, bordures `solid` + `collapse`, cellule bas-droite `#424242`, un style via `<style>` et un via attribut `style`
+- [x] **ex02** `form.html` — formulaire HTML5 complet + intégrer `popup.js` **sans le modifier** (bouton `onclick="displayFormContents();"`)
+- [x] **ex03** `copy.html` — reproduire `page.png` avec `style.css` fourni **non modifiable**, HTML sémantique
+- [x] **ex04** `snippets.html` — importer `file1.js` → `file4.js` sans les modifier, pop-up correct (ordre/encodage)
+- [x] **ex05** `index.html` + assets — réparer jusqu'à **0 erreur / 0 warning** au validateur W3C
 
 **Validation :** `./myawesomescript.sh bit.ly/1O72s3U` → `http://42.fr/` ; pages valides ; pop-up ex02/ex04 fonctionnels.
 
@@ -143,3 +143,4 @@ Constaté le 2026-12-08 :
 | Date | Jour | Ce qui a été fait | Notes |
 |---|---|---|---|
 | 2026-12-08 | 0 | Inventaire des sujets/annexes, constat environnement, création du plan | Composer et extensions manquants |
+| 2026-12-09 | 1 | ex00 → ex05 validés, W3C 0 erreur / 0 warning | Day 1 terminé |
