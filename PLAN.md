@@ -52,7 +52,7 @@ Constaté le 2026-12-08 :
 **Validation :** `./myawesomescript.sh bit.ly/1O72s3U` → `http://42.fr/` ; pages valides ; pop-up ex02/ex04 fonctionnels.
 
 ### Day 2 — Bases de PHP
-- [ ] **ex00** `var.php` — 4 variables, sortie avec `gettype()`, types non codés en dur
+- [x] **ex00** `var.php` — 4 variables, sortie avec `gettype()`, types non codés en dur
 - [ ] **ex01** `csv.php` — lire `ex01.txt`, afficher une valeur par ligne
 - [ ] **ex02** `array2hash.php` — tableau de tableaux → hash `age => name`
 - [ ] **ex03** `array2hash_sorted.php` — hash `name => age` trié alphabétique inverse
@@ -144,3 +144,4 @@ Constaté le 2026-12-08 :
 |---|---|---|---|
 | 2026-12-08 | 0 | Inventaire des sujets/annexes, constat environnement, création du plan | Composer et extensions manquants |
 | 2026-12-09 | 1 | ex00 → ex05 validés, W3C 0 erreur / 0 warning | Day 1 terminé |
+| 2026-12-09 | 2 | ex00 `var.php` validé, sortie identique à l'attendu | `gettype()` utilisé |
