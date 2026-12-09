@@ -51,14 +51,14 @@ Constaté le 2026-12-08 :
 
 **Validation :** `./myawesomescript.sh bit.ly/1O72s3U` → `http://42.fr/` ; pages valides ; pop-up ex02/ex04 fonctionnels.
 
-### Day 2 — Bases de PHP
+### Day 2 — Bases de PHP ✅
 - [x] **ex00** `var.php` — 4 variables, sortie avec `gettype()`, types non codés en dur
 - [ ] **ex01** `csv.php` — lire `ex01.txt`, afficher une valeur par ligne
 - [x] **ex02** `array2hash.php` — tableau de tableaux → hash `age => name`
 - [x] **ex03** `array2hash_sorted.php` — hash `name => age` trié alphabétique inverse
 - [x] **ex04** `capital_city_from.php` — état → capitale, sinon `"Unknown"`
 - [x] **ex05** `search_by_states.php` — gérer états et capitales, messages exacts
-- [ ] **ex06** `mendeleiev.php` — lire `ex06.txt` et générer `mendeleiev.html` (table, `h4`, `ul`, cellules vides)
+- [x] **ex06** `mendeleiev.php` — lire `ex06.txt` et générer `mendeleiev.html` (table, `h4`, `ul`, cellules vides)
 
 **Validation :** chaque script lancé en CLI produit exactement la sortie des exemples.
 
@@ -149,6 +149,7 @@ Constaté le 2026-12-08 :
 | 2026-12-09 | 2 | ex03 `array2hash_sorted.php` validé | `krsort` + `SORT_STRING` |
 | 2026-12-09 | 2 | ex04 `capital_city_from.php` validé | `isset` + `global` |
 | 2026-12-09 | 2 | ex05 `search_by_states.php` validé | `array_search`, messages exacts |
+| 2026-12-09 | 2 | ex06 `mendeleiev.php` validé, HTML généré valide | Day 2 terminé |
 
 ---
 
