@@ -62,8 +62,8 @@ Constaté le 2026-12-08 :
 
 **Validation :** chaque script lancé en CLI produit exactement la sortie des exemples.
 
-### Day 3 — POO PHP
-- [ ] **ex00** `TemplateEngine.php` + `index.php` — remplacer `{param}` depuis `book_description.html`
+### Day 3 — POO 🟡 PHP
+- [x] **ex00** `TemplateEngine.php` + `index.php` — remplacer `{param}` depuis `book_description.html`
 - [ ] **ex01** + `Text.php` — classe `Text` (`__construct`, `append`, `readData` en `<p>`), `createFile($fileName, $text)`
 - [ ] **ex02** + `HotBeverage/Coffee/Tea.php` — getters, héritage, `ReflectionClass`, template `template.html`
 - [ ] **ex03** + `Elem.php` — builder de balises autorisées, `pushElement`, `getHTML`
@@ -150,6 +150,7 @@ Constaté le 2026-12-08 :
 | 2026-12-09 | 2 | ex04 `capital_city_from.php` validé | `isset` + `global` |
 | 2026-12-09 | 2 | ex05 `search_by_states.php` validé | `array_search`, messages exacts |
 | 2026-12-09 | 2 | ex06 `mendeleiev.php` validé, HTML généré valide | Day 2 terminé |
+| 2026-12-10 | 3 | ex00 `TemplateEngine` validé | `strtr`, `file_get_contents`/`file_put_contents` |
 
 ---
 
