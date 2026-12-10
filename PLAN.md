@@ -67,7 +67,7 @@ Constaté le 2026-12-08 :
 - [x] **ex01** + `Text.php` — classe `Text` (`__construct`, `append`, `readData` en `<p>`), `createFile($fileName, $text)`
 - [x] **ex02** + `HotBeverage/Coffee/Tea.php` — getters, héritage, `ReflectionClass`, template `template.html`
 - [x] **ex03** + `Elem.php` — builder de balises autorisées, `pushElement`, `getHTML`
-- [ ] **ex04** + `MyException.php` — exception sur balise inconnue, attributs, `table/tr/th/td/ul/ol/li`
+- [x] **ex04** + `MyException.php` — exception sur balise inconnue, attributs, `table/tr/th/td/ul/ol/li`
 - [ ] **ex05** — `validPage()` : règles de structure HTML, tests fournis
 
 **Validation :** les exemples des sujets produisent le HTML attendu ; les exceptions se déclenchent.
@@ -154,6 +154,7 @@ Constaté le 2026-12-08 :
 | 2026-12-10 | 3 | ex01 `Text` + composition validés | constructeur, `$this`, `[]`, type hint |
 | 2026-12-10 | 3 | ex02 héritage + réflexion validés | `extends`, `protected`, `ReflectionClass` |
 | 2026-12-10 | 3 | ex03 `Elem` + arbre HTML validés | récursivité, `instanceof`, liste blanche |
+| 2026-12-10 | 3 | ex04 attributs + `MyException` validés | table/listes, échappement |
 
 ---
 
