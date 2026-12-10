@@ -16,7 +16,7 @@ class Elem{
 
 	public function __construct($element, $content = null){
 		if (!in_array($element, self::ALLOWED, true)){
-			throw new InvalidArgumentException("HTML tag not allowed: $element");
+			throw new Exception("HTML tag not allowed: $element");
 		}
 		$this->element = $element;
 
