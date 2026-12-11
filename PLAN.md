@@ -75,7 +75,7 @@ Constaté le 2026-12-08 :
 ### Day 4 — Composer
 - [x] **ex00** Composer installé globalement
 - [x] **ex01** 5 `composer.json` avec les contraintes de versions de Monolog
-- [ ] **ex02** PHPUnit en `require-dev` (LTS)
+- [x] **ex02** PHPUnit en `require-dev` (LTS)
 - [ ] **ex03** `composer install` vs `composer update` (dossier + fichiers modifiés)
 
 **Validation :** `composer show` / `composer.lock` cohérents avec chaque contrainte.
@@ -158,6 +158,7 @@ Constaté le 2026-12-08 :
 | 2026-12-10 | 3 | ex05 `validPage()` + 13 tests validés | Day 3 terminé |
 | 2026-12-11 | 4 | ex01 Monolog : 5 contraintes validées | 2.3.0 / 2.3.5 / 2.1.1 / 2.9.1 / 2.3.4 |
 | 2026-12-11 | 4 | ex00 script `install_composer.sh` ajouté | Composer 2.11.4, PHP 8.4.28 |
+| 2026-12-11 | 4 | ex02 PHPUnit 10.5.67 en `require-dev` | `--no-dev` vérifié |
 
 ---
 
