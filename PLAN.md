@@ -74,7 +74,7 @@ Constaté le 2026-12-08 :
 
 ### Day 4 — Composer
 - [ ] **ex00** Composer installé globalement
-- [ ] **ex01** 5 `composer.json` avec les contraintes de versions de Monolog
+- [x] **ex01** 5 `composer.json` avec les contraintes de versions de Monolog
 - [ ] **ex02** PHPUnit en `require-dev` (LTS)
 - [ ] **ex03** `composer install` vs `composer update` (dossier + fichiers modifiés)
 
@@ -156,6 +156,7 @@ Constaté le 2026-12-08 :
 | 2026-12-10 | 3 | ex03 `Elem` + arbre HTML validés | récursivité, `instanceof`, liste blanche |
 | 2026-12-10 | 3 | ex04 attributs + `MyException` validés | table/listes, échappement |
 | 2026-12-10 | 3 | ex05 `validPage()` + 13 tests validés | Day 3 terminé |
+| 2026-12-11 | 4 | ex01 Monolog : 5 contraintes validées | 2.3.0 / 2.3.5 / 2.1.1 / 2.9.1 / 2.3.4 |
 
 ---
 
