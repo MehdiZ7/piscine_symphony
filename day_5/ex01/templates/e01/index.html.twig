@@ -1,0 +1,12 @@
+{% extends "base.html.twig" %}
+
+{% block content %}
+<ul>
+{% for slug, article in articles %}
+    <li>
+        <a href="{{ path('e01_article', {'article': slug}) }}">{{ article.title }}</a>
+    </li>
+{% endfor %}
+</ul>
+{% endblock %}
+

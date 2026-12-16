@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}Bienvenue les champimignons{% endblock %}</title>
+    </head>
+    <body>
+        <header>
+            Vive les champignons
+            <a href="{{ path('e01_index') }}"> Accueil</a>
+        </header>
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+        <footer>
+            Hmmm c'est bon !
+        </footer>
+    </body>
+</html>

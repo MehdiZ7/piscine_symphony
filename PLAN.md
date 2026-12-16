@@ -82,7 +82,7 @@ Constaté le 2026-12-08 :
 
 ### Day 5 — Bases de Symfony
 - [x] **ex00** `/e00/firstpage` → `Hello world!` sans template, `Response`
-- [ ] **ex01** `/e01` + `/e01/{article}` + 3 articles, `base.html.twig`, header/footer, URL inconnue → accueil
+- [x] **ex01** `/e01` + `/e01/{article}` + 3 articles, `base.html.twig`, header/footer, URL inconnue → accueil
 - [ ] **ex02** `/e02` formulaire (message + timestamp oui/non), écriture fichier configurable, validation serveur, mémorisation
 - [ ] **ex03** `/e03` nuances de couleurs, nombre configurable dans `services.yml`, généré en Twig
 
@@ -161,6 +161,7 @@ Constaté le 2026-12-08 :
 | 2026-12-11 | 4 | ex02 PHPUnit 10.5.67 en `require-dev` | `--no-dev` vérifié |
 | 2026-12-11 | 4 | ex03 install vs update validé | Day 4 terminé |
 | 2026-12-15 | 5 | ex00 validé : projet Symfony 7.4 LTS, route `/e00/firstpage` → `Hello world!`, 404 sur URL inconnue | Contrôleur + `Response`, serveur Symfony CLI, slash final redirigé (301) |
+| 2026-12-16 | 5 | ex01 validé : `/e01`, `/e01/{article}`, 3 articles, catégorie inconnue → page principale | TwigBundle, `base.html.twig` + templates enfants, header/footer, route paramétrée |
 
 ---
 
