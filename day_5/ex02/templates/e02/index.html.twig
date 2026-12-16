@@ -1,0 +1,15 @@
+{% extends "base.html.twig" %}
+
+{% block content %}
+{{ form_start(form) }}
+{{ form_row(form.message) }}
+{{ form_row(form.includeTimestamp) }}
+{{ form_row(form.submit) }}
+{{ form_end(form) }}
+
+{% if lastLine is not null %}
+    <p>Dernière ligne ajoutée: {{ lastLine }}</p>
+{% endif %}
+
+
+{% endblock %}
