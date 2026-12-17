@@ -89,7 +89,7 @@ Constaté le 2026-12-08 :
 **Validation :** routes sans slash final aussi, 404 sur routes inconnues, formulaires validés serveur.
 
 ### Day 6 — SQL & ORM (14 exos)
-- [ ] **ex00** table SQL (`persons`) + route + messages
+- [x] **ex00** table SQL (`persons`) + route + messages
 - [ ] **ex01** même table via entité Doctrine
 - [ ] **ex02** insert/read SQL + formulaire
 - [ ] **ex03** insert/read ORM + validation
@@ -164,6 +164,7 @@ Constaté le 2026-12-08 :
 | 2026-12-16 | 5 | ex01 validé : `/e01`, `/e01/{article}`, 3 articles, catégorie inconnue → page principale | TwigBundle, `base.html.twig` + templates enfants, header/footer, route paramétrée |
 | 2026-12-16 | 5 | ex02 validé : formulaire Form (Message + Include timestamp), validation serveur, écriture fichier configurable, dernière ligne affichée | Form + Validator, `handleRequest`/`isValid`, paramètre `services.yaml`, `FILE_APPEND` |
 | 2026-12-17 | 5 | ex03 validé : tableau dynamique de nuances (noir, rouge, bleu, vert) avec nombre de lignes configurable | Interpolation RGB côté contrôleur, boucles Twig imbriquées, styles de cellules ; Day 5 terminé |
+| 2026-12-17 | 6 | ex00 validé : projet Symfony neuf, SQLite via PDO, table `persons` créée avec `CREATE TABLE IF NOT EXISTS`, page bouton + messages | SQL/PDO, routes attribut + YAML, `app.database_path` |
 
 ---
 
