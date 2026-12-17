@@ -1,0 +1,22 @@
+{% extends "base.html.twig" %}
+
+{% block content %}
+<table>
+    <thead>
+        <tr>
+            {% for color in colors %}
+                <th style="width: 80px; height: 40px">{{ color }}</th>
+            {% endfor %}
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in rows %}
+            <tr>
+                {% for shade in row %}
+                    <td style="width: 80px; height: 40px; background-color: {{ shade }};">&nbsp;</td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

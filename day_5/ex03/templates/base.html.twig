@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}ColorFull !{% endblock %}</title>
+    </head>
+    <body>
+        <header>
+            Fifty shades of colors !
+            <a href="{{ path('e03_index') }}">   Welcome</a>
+        </header>
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+        <footer>
+            That's all folks !!
+        </footer>
+    </body>
+</html>
